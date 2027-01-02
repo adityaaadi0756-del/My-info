@@ -1,0 +1,94 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #07111f, #142b50, #312e81);
+    color: white;
+    min-height: 100vh;
+    padding: 60px 20px;
+}
+
+#Skills {
+    max-width: 1150px;
+    margin: auto;
+    text-align: center;
+}
+
+#Skills h1 {
+    font-size: 45px;
+    color: #38bdf8;
+    margin-bottom: 12px;
+}
+
+#Skills > p {
+    color: #cbd5e1;
+    margin-bottom: 45px;
+}
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.skill-card {
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(56,189,248,0.2);
+    border-radius: 20px;
+    padding: 35px 20px;
+    transition: 0.4s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-12px);
+    background: rgba(56,189,248,0.13);
+    border-color: #38bdf8;
+    box-shadow: 0 15px 35px rgba(56,189,248,0.2);
+}
+
+.skill-card img {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+    margin-bottom: 20px;
+    transition: 0.4s;
+}
+
+.skill-card:hover img {
+    transform: scale(1.15) rotate(5deg);
+}
+
+.skill-card h3 {
+    color: #38bdf8;
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.skill-card p {
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    .skills-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #Skills h1 {
+        font-size: 34px;
+    }
+}
+
+@media (max-width: 480px) {
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,129 @@
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e3a8a, #312e81);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 15px;
+}
+
+/* Contact Section */
+#Contact {
+    width: 100%;
+    max-width: 550px;
+    background: rgba(255, 255, 255, 0.96);
+    padding: 40px;
+    border-radius: 22px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+/* Heading */
+#Contact h2 {
+    text-align: center;
+    font-size: 32px;
+    color: #172554;
+    margin-bottom: 25px;
+    font-weight: 700;
+}
+
+/* Profile Image */
+#Contact img {
+    display: block;
+    margin: 0 auto 25px;
+    width: 125px;
+    height: 125px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #2563eb;
+    box-shadow: 0 5px 20px rgba(37, 99, 235, 0.3);
+}
+
+/* Labels */
+#Contact label {
+    display: inline-block;
+    color: #1e293b;
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 7px;
+}
+
+/* Text Inputs */
+#Contact input[type="text"],
+#Contact input[type="email"],
+#Contact input[type="tel"] {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 9px;
+    outline: none;
+    font-family: inherit;
+    font-size: 14px;
+    background: #f8fafc;
+    transition: 0.3s ease;
+}
+
+#Contact input:focus {
+    border-color: #2563eb;
+    background: white;
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+}
+
+/* Radio and Checkbox */
+#Contact input[type="radio"],
+#Contact input[type="checkbox"] {
+    accent-color: #2563eb;
+    width: 16px;
+    height: 16px;
+    margin: 7px 8px 7px 2px;
+    cursor: pointer;
+}
+
+#Contact form {
+    color: #334155;
+    font-size: 14px;
+}
+
+/* Submit Button */
+#Contact input[type="submit"] {
+    width: 100%;
+    padding: 14px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #2563eb, #4f46e5);
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#Contact input[type="submit"]:hover {
+    background: linear-gradient(135deg, #1d4ed8, #3730a3);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.3);
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    #Contact {
+        padding: 25px 20px;
+    }
+
+    #Contact h2 {
+        font-size: 26px;
+    }
+}
